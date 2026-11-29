@@ -1,6 +1,6 @@
 # api-de-pets-perfTest
 
-# API de Pets — Testes de Performance com Apache JMeter
+# API de Pets - Testes de Performance com Apache JMeter
 
 ## Requisitos
 - Apache JMeter 5.6.3 ou superior.
